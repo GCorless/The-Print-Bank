@@ -21,7 +21,7 @@ In the project folder there is a Figma file to take styling from, the font is in
 3. Use **Advanced Custom Fields(ACF)** plugin to make "About The Print Bank" section heading and text editable from the WordPress admin panel.
 4. Try match the Figma design as closely as you can, and make sure the layout is responsive across desktop (1920px) and mobile (402px).
 
-On completion, submit the GitHub or Bitbucket, with code and database, to web@thedesignbank.co.uk.
+On completion, submit the GitHub or Bitbucket, with **code and database sql file**, to web@thedesignbank.co.uk.
 
 Use Git as you would normally, committing when you would normally, branching if necessary.
 

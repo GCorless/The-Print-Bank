@@ -16,9 +16,9 @@ In the project folder there is a Figma file to take styling from, the font is in
 
 **All images and font file can be found in /assets folder**
 
-1. Setup a local Wordpress developer enviroment using provided docker compose.yml or any other prefered method.
-2. Create a WordPress homepage for Figma design using PHP, HTML and CSS, that works on both desktop and mobile.
-3. Use **Advanced Custom Fields(ACF)** plugin to make "About The Print Bank" section heading and text editable from WordPress admin panel.
+1. Setup a local WordPress developer environment using provided docker compose.yml or any other preferred method.
+2. Create a WordPress homepage for the Figma design using PHP, HTML and CSS, that works on both desktop and mobile.
+3. Use **Advanced Custom Fields(ACF)** plugin to make "About The Print Bank" section heading and text editable from the WordPress admin panel.
 4. Try match the Figma design as closely as you can, and make sure the layout is responsive across desktop (1920px) and mobile (402px).
 
 On completion, submit the GitHub or Bitbucket, with code and database, to web@thedesignbank.co.uk.

@@ -1,1 +1,23 @@
 .DS_Store
+
+# WordPress core: the Docker image installs these, so they aren't committed
+/wp-admin/
+/wp-includes/
+/wp-*.php
+/index.php
+/xmlrpc.php
+/license.txt
+/readme.html
+/.htaccess
+
+# wp-config.php holds secret keys (also matched by /wp-*.php above)
+wp-config.php
+
+# wp-content: only commit the Print Bank theme and the ACF plugin
+/wp-content/*
+!/wp-content/themes/
+!/wp-content/plugins/
+/wp-content/themes/*
+!/wp-content/themes/printbank/
+/wp-content/plugins/*
+!/wp-content/plugins/advanced-custom-fields/
